@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Knowledge Hub — XYZ Pesticides</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="blog.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <div class="nav-brand">
+        <a href="homepage.html" style="display:flex; align-items:center; gap:8px;">
+            <i class="fa-solid fa-leaf brand-icon"></i> 
+            <span>XYZ<span class="text-accent">Pesticides</span></span>
+        </a>
+      </div>
+      <button class="nav-toggle" id="navToggle"><span class="hamburger"></span></button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="../homepage/homepage.html" class="nav-link">Home</a></li>
+        <li><a href="../products/products.html" class="nav-link">Products</a></li>
+        <li><a href="blog.html" class="nav-link active-link">Knowledge Hub</a></li>
+        <li><a href="../contact/contact.html" class="nav-link btn-nav">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="blog-hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content center">
+      <span class="hero-tag fade-up">Farmer's Academy</span>
+      <h1 class="hero-title fade-up delay-1">Cultivating <em>Knowledge</em></h1>
+      <p class="hero-subtitle fade-up delay-2">Expert advice, seasonal guides, and R&D updates to help you grow better.</p>
+      
+      <div class="search-wrapper fade-up delay-3">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="blogSearch" placeholder="Search articles (e.g., 'Cotton', 'Pest Control')...">
+      </div>
+    </div>
+  </header>
+
+  <div class="filter-bar-sticky">
+    <div class="container filter-scroll">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="advisory">Crop Advisory</button>
+      <button class="filter-btn" data-filter="pest">Pest Management</button>
+      <button class="filter-btn" data-filter="video">Videos</button>
+      <button class="filter-btn" data-filter="rnd">R&D Updates</button>
+    </div>
+  </div>
+
+  <section class="section blog-feed">
+    <div class="container">
+      
+      <article class="featured-card reveal">
+        <div class="feat-img">
+          <img src="ihome.jpg" alt="Field">
+          <span class="category-tag">Seasonal Tip</span>
+        </div>
+        <div class="feat-content">
+          <div class="meta-date"><i class="fa-regular fa-calendar"></i> Oct 15, 2025</div>
+          <h2>Preparing Your Soil for the Winter Wheat Cycle</h2>
+          <p>A comprehensive guide on pre-sowing soil treatment, micronutrient balancing, and selecting the right seed variety for maximum yield this Rabi season.</p>
+          <a href="#" class="read-more">Read Full Guide <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <div class="blog-grid" id="blogGrid">
+        
+        <article class="blog-card" data-category="pest">
+          <div class="card-thumb">
+            <img src="OIP.webp" alt="Pest">
+            <span class="category-tag">Pest Management</span>
+          </div>
+          <div class="card-body">
+            <div class="meta-date">Oct 10, 2025</div>
+            <h4>Combating the Pink Bollworm Crisis</h4>
+            <p>New protocols for early detection and integrated pest management in cotton fields.</p>
+            <a href="#" class="link-btn">Read Article</a>
+          </div>
+        </article>
+
+        <article class="blog-card video-card" data-category="video">
+          <div class="card-thumb">
+            <div class="play-overlay"><i class="fa-solid fa-play"></i></div>
+            <img src="ihome.jpg" alt="Video Thumb"> <span class="category-tag video">Video Series</span>
+          </div>
+          <div class="card-body">
+            <div class="meta-date">Sep 28, 2025</div>
+            <h4>How to Mix 'Dangal' Correctly</h4>
+            <p>A 2-minute visual guide on dosage and safety precautions while mixing.</p>
+            <a href="#" class="link-btn">Watch Now</a>
+          </div>
+        </article>
+
+        <article class="blog-card" data-category="advisory">
+          <div class="card-thumb">
+            <img src="ihome.jpg" alt="Rice">
+            <span class="category-tag">Crop Advisory</span>
+          </div>
+          <div class="card-body">
+            <div class="meta-date">Sep 15, 2025</div>
+            <h4>Maximizing Rice Yields</h4>
+            <p>Top 5 strategies used by award-winning farmers in Punjab this year.</p>
+            <a href="#" class="link-btn">Read Article</a>
+          </div>
+        </article>
+
+        <article class="blog-card" data-category="rnd">
+          <div class="card-thumb">
+            <img src="https://img.icons8.com/ios/100/microscope.png" style="object-fit:contain; padding:2rem; background:#f0f0f0;" alt="Lab">
+            <span class="category-tag rnd">R&D Update</span>
+          </div>
+          <div class="card-body">
+            <div class="meta-date">Aug 20, 2025</div>
+            <h4>Molecule X-22: The Future?</h4>
+            <p>Our lab has made a breakthrough in organic pest repellents. Here is a sneak peek.</p>
+            <a href="#" class="link-btn">Read Update</a>
+          </div>
+        </article>
+
+        <article class="blog-card resource-card" data-category="advisory">
+          <div class="card-body center-content">
+            <div class="res-icon"><i class="fa-solid fa-file-pdf"></i></div>
+            <h4>Fertilizer Calendar 2025</h4>
+            <p>Download the complete month-wise schedule for all major crops.</p>
+            <button class="btn btn-primary btn-sm"><i class="fa-solid fa-download"></i> Download PDF</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section newsletter-section">
+    <div class="container center">
+      <div class="newsletter-box reveal">
+        <i class="fa-regular fa-envelope-open icon-lg"></i>
+        <h3>Stay Updated</h3>
+        <p>Get the latest farming tips and product offers directly to your inbox.</p>
+        <form class="news-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+          <input type="email" placeholder="Enter your email address" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container center">
+      <p>&copy; <span id="year"></span> XYZ Pesticides. Innovating Agriculture.</p>
+    </div>
+  </footer>
+
+  <script src="blog.js"></script>
+</body>
+</html>

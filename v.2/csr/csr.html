@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sustainability (CSR) — XYZ Pesticides</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="csr.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <div class="nav-brand">
+        <a href="../homepage/homepage.html" style="display:flex; align-items:center; gap:8px;">
+            <i class="fa-solid fa-leaf brand-icon"></i> 
+            <span>XYZ<span class="text-accent">Pesticides</span></span>
+        </a>
+      </div>
+      <button class="nav-toggle" id="navToggle"><span class="hamburger"></span></button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="../homepage/homepage.html" class="nav-link">Home</a></li>
+        <li><a href="../aboutus/aboutus.html" class="nav-link">About Us</a></li>
+        <li><a href="csr.html" class="nav-link active-link">Sustainability</a></li>
+        <li><a href="../contact/contact.html" class="nav-link btn-nav">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="csr-hero">
+    <div class="hero-overlay"></div>
+    <div class="container center hero-content">
+      <span class="badge-pill fade-up">Our Responsibility</span>
+      <h1 class="hero-title fade-up delay-1">Growing <em>Green.</em> Giving Back.</h1>
+      <p class="hero-subtitle fade-up delay-2">We believe that true agricultural progress happens only when the earth and the farmer thrive together.</p>
+    </div>
+  </header>
+
+  <section class="section philosophy-section">
+    <div class="container">
+      <div class="section-header center">
+        <h3 class="section-title">Responsible <em>Agriculture</em></h3>
+        <p class="section-desc">Our sustainability framework is built on three core pillars.</p>
+      </div>
+
+      <div class="phil-grid">
+        <div class="phil-card reveal">
+          <div class="icon-wrapper"><i class="fa-solid fa-seedling"></i></div>
+          <h4>Eco-Conscious Chemistry</h4>
+          <p>Developing molecules that degrade faster in soil, leaving zero residue for the next crop cycle.</p>
+        </div>
+        <div class="phil-card reveal delay-1">
+          <div class="icon-wrapper"><i class="fa-solid fa-hands-holding-child"></i></div>
+          <h4>Farmer Prosperity</h4>
+          <p>Ensuring fair pricing and free technical education to uplift the rural farming community.</p>
+        </div>
+        <div class="phil-card reveal delay-2">
+          <div class="icon-wrapper"><i class="fa-solid fa-recycle"></i></div>
+          <h4>Plastic Neutrality</h4>
+          <p>Commitment to collecting and recycling 100% of the plastic used in our packaging bottles.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section initiatives-section bg-cream">
+    <div class="container">
+      
+      <div class="init-row reveal">
+        <div class="init-img">
+          <img src="ihome.jpg" alt="Farmer Education Class"> <div class="img-decor"></div>
+        </div>
+        <div class="init-text">
+          <span class="tag">Education</span>
+          <h3>'Kisan Pathshala' Program</h3>
+          <p>We conduct weekly on-ground workshops across 500 villages. Our experts teach farmers about:</p>
+          <ul class="check-list">
+            <li><i class="fa-solid fa-check"></i> Safe spraying techniques (PPE usage).</li>
+            <li><i class="fa-solid fa-check"></i> Integrated Pest Management (IPM).</li>
+            <li><i class="fa-solid fa-check"></i> Soil health restoration.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="init-row reverse reveal">
+        <div class="init-img">
+          <img src="OIP.webp" alt="Recycling"> <div class="img-decor"></div>
+        </div>
+        <div class="init-text">
+          <span class="tag">Environment</span>
+          <h3>Project 'Clean Fields'</h3>
+          <p>Discarded pesticide bottles are a hazard. We have set up collection centers at every dealership.</p>
+          <p>Farmers are incentivized to return empty containers, which are then sent to government-approved recycling plants to be converted into industrial piping.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section impact-section">
+    <div class="container center">
+      <h3 class="section-title text-white">Our Impact <em>So Far</em></h3>
+      
+      <div class="impact-grid" id="counterSection">
+        
+        <div class="impact-item">
+          <div class="impact-number" data-target="50000">0</div>
+          <p>Farmers Trained</p>
+        </div>
+
+        <div class="impact-item">
+          <div class="impact-number" data-target="120">0</div>
+          <p>Villages Adopted</p>
+        </div>
+
+        <div class="impact-item">
+          <div class="impact-number" data-target="5">0</div>
+          <p>Million Plastic Bottles Recycled</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container center">
+      <p>&copy; <span id="year"></span> XYZ Pesticides. Innovating Agriculture.</p>
+    </div>
+  </footer>
+
+  <script src="csr.js"></script>
+</body>
+</html>

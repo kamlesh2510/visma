@@ -1,0 +1,105 @@
+/* --- SHARED VARIABLES --- */
+:root {
+    --primary: #123321;
+    --accent: #F28F2E;
+    --light-green: #4CAF50;
+    --cream: #F9F9F5;
+    --white: #ffffff;
+    --text-dark: #1a1a1a;
+    --border: #e0e0e0;
+    
+    --font-head: 'Playfair Display', serif;
+    --font-body: 'Manrope', sans-serif;
+    
+    --shadow-card: 0 4px 20px rgba(0,0,0,0.06);
+    --shadow-hover: 0 12px 30px rgba(0,0,0,0.12);
+  }
+  
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: var(--font-body); background-color: var(--cream); color: var(--text-dark); }
+  a { text-decoration: none; color: inherit; }
+  
+  /* --- NAV --- */
+  .navbar { position: sticky; top: 0; z-index: 1000; background: rgba(255,255,255,0.95); padding: 1rem 0; border-bottom: 1px solid var(--border); }
+  .nav-inner { display: flex; justify-content: space-between; align-items: center; }
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+  .nav-brand { font-size: 1.5rem; font-weight: 700; font-family: var(--font-head); color: var(--primary); }
+  .text-accent { color: var(--accent); }
+  .nav-menu { display: flex; gap: 2rem; list-style: none; }
+  .nav-link { font-weight: 600; font-size: 0.95rem; color: var(--primary); }
+  .active-link { color: var(--accent); }
+  .btn-nav { padding: 0.5rem 1rem; background: var(--primary); color: white; border-radius: 50px; }
+  .nav-toggle { display: none; background: none; border: none; font-size: 1.5rem; }
+  
+  /* --- HERO --- */
+  .page-hero { background: var(--primary); color: white; padding: 4rem 0; text-align: center; }
+  .hero-title { font-family: var(--font-head); font-size: 3rem; margin-bottom: 0.5rem; }
+  .hero-title em { color: var(--accent); font-style: italic; }
+  .hero-subtitle { opacity: 0.8; }
+  
+  /* --- LAYOUT --- */
+  .section { padding: 3rem 0; }
+  .catalog-layout { display: grid; grid-template-columns: 260px 1fr; gap: 3rem; align-items: start; }
+  
+  /* --- SIDEBAR FILTERS --- */
+  .filters-sidebar { background: white; padding: 1.5rem; border-radius: 12px; border: 1px solid var(--border); position: sticky; top: 90px; }
+  .filter-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; }
+  .filter-header h3 { font-family: var(--font-head); font-size: 1.2rem; }
+  .clear-btn { background: none; border: none; color: #888; font-size: 0.85rem; cursor: pointer; text-decoration: underline; }
+  
+  .filter-group { margin-bottom: 2rem; }
+  .filter-group h4 { font-size: 0.95rem; margin-bottom: 0.8rem; display: flex; align-items: center; gap: 8px; color: var(--primary); }
+  .checkbox-list label { display: block; margin-bottom: 0.6rem; font-size: 0.9rem; cursor: pointer; color: #555; }
+  .checkbox-list input { margin-right: 8px; accent-color: var(--accent); }
+  
+  .search-box { position: relative; }
+  .search-box input { width: 100%; padding: 10px 10px 10px 35px; border-radius: 6px; border: 1px solid var(--border); font-family: inherit; }
+  .search-box i { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: #999; }
+  
+  /* --- PRODUCT GRID AREA --- */
+  .results-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; }
+  #resultCount { font-weight: 600; color: #666; font-size: 0.9rem; }
+  .filter-toggle-btn { display: none; padding: 8px 16px; background: white; border: 1px solid var(--border); border-radius: 6px; font-weight: 600; cursor: pointer; }
+  
+  .product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.5rem; }
+  
+  /* --- PRODUCT CARD --- */
+  .product-card { background: white; border-radius: 12px; overflow: hidden; border: 1px solid transparent; box-shadow: var(--shadow-card); transition: 0.3s; display: flex; flex-direction: column; }
+  .product-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-hover); border-color: rgba(242, 143, 46, 0.3); }
+  
+  .card-img-wrap { height: 180px; background: #f4f4f4; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+  .card-img-wrap img { height: 70%; transition: 0.4s; mix-blend-mode: multiply; }
+  .product-card:hover img { transform: scale(1.1) rotate(2deg); }
+  
+  .badge { position: absolute; top: 10px; left: 10px; background: var(--primary); color: white; font-size: 0.7rem; padding: 4px 8px; border-radius: 4px; font-weight: 700; text-transform: uppercase; }
+  .badge.organic { background: var(--light-green); }
+  
+  .card-info { padding: 1.2rem; flex-grow: 1; display: flex; flex-direction: column; }
+  .card-type { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; color: #888; margin-bottom: 4px; }
+  .card-info h4 { font-family: var(--font-head); font-size: 1.15rem; color: var(--primary); margin-bottom: 0.5rem; }
+  .card-purpose { font-size: 0.85rem; color: #555; line-height: 1.4; margin-bottom: 1rem; flex-grow: 1; }
+  
+  .card-cta { margin-top: auto; width: 100%; padding: 10px; border: 1px solid var(--primary); background: transparent; color: var(--primary); font-weight: 600; border-radius: 6px; cursor: pointer; transition: 0.2s; }
+  .card-cta:hover { background: var(--primary); color: white; }
+  
+  /* Empty State */
+  .empty-state { text-align: center; padding: 4rem 0; color: #999; grid-column: 1 / -1; }
+  .empty-state i { font-size: 3rem; margin-bottom: 1rem; opacity: 0.5; }
+  
+  /* --- FOOTER --- */
+  .footer { background: #0f2b1d; color: rgba(255,255,255,0.6); padding: 2rem 0; margin-top: 4rem; text-align: center; font-size: 0.9rem; }
+  
+  /* --- RESPONSIVE --- */
+  @media (max-width: 900px) {
+    .catalog-layout { grid-template-columns: 1fr; }
+    .filters-sidebar { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100vh; z-index: 2000; border-radius: 0; overflow-y: auto; }
+    .filters-sidebar.active { display: block; }
+    .filter-toggle-btn { display: inline-flex; align-items: center; gap: 6px; }
+    
+    /* Close button for mobile filter */
+    .filter-header::after { content: '✕'; font-size: 1.5rem; cursor: pointer; margin-left: auto; padding: 0 10px; }
+    .filter-header { border-bottom: 1px solid #eee; padding-bottom: 10px; }
+    
+    .nav-menu { display: none; } /* Simplified mobile nav logic assumed present or hidden */
+    .nav-toggle { display: block; }
+  }

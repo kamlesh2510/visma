@@ -1,0 +1,131 @@
+/* --- SHARED VARIABLES (From Homepage) --- */
+:root {
+    --primary: #123321;   /* Deep Forest Green */
+    --accent: #F28F2E;    /* Harvest Orange */
+    --light-green: #4CAF50;
+    --cream: #F9F9F5;
+    --white: #ffffff;
+    --text-dark: #1a1a1a;
+    --text-gray: #666;
+    
+    --font-head: 'Playfair Display', serif;
+    --font-body: 'Manrope', sans-serif;
+    
+    --shadow-card: 0 10px 40px -10px rgba(0,0,0,0.08);
+    --shadow-hover: 0 20px 50px -10px rgba(0,0,0,0.15);
+  }
+  
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: var(--font-body); background-color: var(--cream); color: var(--text-dark); line-height: 1.6; }
+  
+  /* --- TYPOGRAPHY & UTILS --- */
+  h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 700; color: var(--primary); }
+  em { color: var(--accent); font-style: italic; }
+  a { text-decoration: none; color: inherit; transition: 0.3s; }
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+  .center { text-align: center; }
+  .section { padding: 5rem 0; }
+  .section-title { font-size: 2.5rem; margin-bottom: 1rem; }
+  .section-desc { color: var(--text-gray); margin-bottom: 3rem; }
+  .text-accent { color: var(--accent); }
+  
+  /* --- NAV (Compact Version for sub-page) --- */
+  .navbar {
+    position: sticky; top: 0; z-index: 1000;
+    background: rgba(255,255,255,0.95); backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0,0,0,0.05); padding: 1rem 0;
+  }
+  .nav-inner { display: flex; justify-content: space-between; align-items: center; }
+  .nav-brand { font-size: 1.5rem; font-weight: 700; font-family: var(--font-head); color: var(--primary); }
+  .nav-menu { display: flex; gap: 2rem; list-style: none; align-items: center; }
+  .nav-link { font-weight: 600; font-size: 0.95rem; color: var(--primary); position: relative; }
+  .active-link { color: var(--accent); }
+  .btn-nav { padding: 0.6rem 1.2rem; background: var(--primary); color: white; border-radius: 50px; }
+  .nav-toggle { display: none; background: none; border: none; font-size: 1.5rem; cursor: pointer; }
+  
+  /* --- PAGE HERO --- */
+  .page-hero {
+    height: 50vh; min-height: 350px; position: relative;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--primary); color: white; overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute; inset: 0; opacity: 0.2;
+    background: url('ihome.jpg') center/cover; /* Reusing home image or generic pattern */
+    filter: grayscale(100%);
+  }
+  .hero-content { position: relative; z-index: 2; }
+  .hero-title { font-size: 3.5rem; color: white; line-height: 1.2; margin-bottom: 1rem; }
+  .hero-subtitle { font-size: 1.2rem; opacity: 0.9; max-width: 600px; margin: 0 auto; }
+  
+  /* --- STORY SECTION --- */
+  .split-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+  .sub-head { font-family: var(--font-body); text-transform: uppercase; letter-spacing: 2px; font-size: 0.85rem; color: var(--accent); margin-bottom: 0.5rem; }
+  .img-frame {
+    height: 400px; background: #e0e5e0; border-radius: 20px; position: relative; overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .overlay-icon { font-size: 6rem; color: rgba(18, 51, 33, 0.1); }
+  
+  /* --- MISSION & VISION (Dark) --- */
+  .mission-vision { background: var(--primary); color: white; padding: 6rem 0; }
+  .mv-grid { display: flex; justify-content: space-between; align-items: flex-start; gap: 2rem; position: relative; }
+  .mv-divider { width: 1px; background: rgba(255,255,255,0.2); height: 150px; align-self: center; }
+  .mv-card { flex: 1; text-align: center; padding: 0 2rem; }
+  .mv-card h3 { color: white; margin-bottom: 1rem; font-size: 2rem; }
+  .mv-card p { opacity: 0.8; font-size: 1.05rem; }
+  .icon-box { font-size: 2.5rem; color: var(--accent); margin-bottom: 1.5rem; }
+  
+  /* --- VALUES --- */
+  .values-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+  .value-item {
+    background: white; padding: 2rem; border-radius: 16px; box-shadow: var(--shadow-card);
+    text-align: center; transition: 0.3s;
+  }
+  .value-item:hover { transform: translateY(-10px); }
+  .v-icon { width: 60px; height: 60px; border-radius: 50%; display: grid; place-items: center; margin: 0 auto 1.5rem auto; font-size: 1.5rem; color: white; }
+  .c-1 { background: #4CAF50; }
+  .c-2 { background: #FFC107; color: #333; }
+  .c-3 { background: #2196F3; }
+  .c-4 { background: var(--accent); }
+  
+  /* --- TEAM --- */
+  .bg-cream { background: #f4f4f0; }
+  .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+  .team-card {
+    background: white; border-radius: 16px; overflow: hidden; box-shadow: var(--shadow-card);
+    transition: 0.3s; text-align: center; padding-bottom: 2rem;
+  }
+  .team-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-hover); }
+  .member-img {
+    height: 200px; background: #ddd; display: grid; place-items: center; color: #999; font-size: 4rem;
+    margin-bottom: 1.5rem; position: relative;
+  }
+  .member-img::after {
+    content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 4px; background: var(--accent);
+  }
+  .member-info h4 { font-size: 1.3rem; margin-bottom: 0.2rem; }
+  .role { display: block; font-size: 0.9rem; color: var(--accent); font-weight: 700; margin-bottom: 1rem; }
+  .member-info p { padding: 0 1.5rem; font-size: 0.9rem; color: var(--text-gray); margin-bottom: 1rem; }
+  .socials a { color: var(--primary); margin: 0 8px; font-size: 1.1rem; }
+  .socials a:hover { color: var(--accent); }
+  
+  /* --- FOOTER --- */
+  .footer { background: #123321; color: rgba(255,255,255,0.6); padding: 2rem 0; font-size: 0.9rem; }
+  
+  /* --- ANIMATIONS --- */
+  .fade-up, .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+  .active-reveal { opacity: 1; transform: translateY(0); }
+  .delay-1 { transition-delay: 0.15s; }
+  .delay-2 { transition-delay: 0.3s; }
+  .delay-3 { transition-delay: 0.45s; }
+  
+  /* --- RESPONSIVE --- */
+  @media (max-width: 900px) {
+    .split-layout, .mv-grid, .values-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .mv-divider { display: none; }
+    .mv-grid { flex-direction: column; }
+    .nav-menu { display: none; } /* Simplified mobile nav for brevity */
+    .nav-toggle { display: block; }
+    .hero-title { font-size: 2.5rem; }
+  }

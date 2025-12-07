@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dealer Network — XYZ Pesticides</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="dealers.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <div class="nav-brand">
+        <a href="../homepage/homepage.html" style="display:flex; align-items:center; gap:8px;">
+            <i class="fa-solid fa-leaf brand-icon"></i> 
+            <span>XYZ<span class="text-accent">Pesticides</span></span>
+        </a>
+      </div>
+      <button class="nav-toggle" id="navToggle"><span class="hamburger"></span></button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="../homepage/homepage.html" class="nav-link">Home</a></li>
+        <li><a href="../product-detail/product-detail.html" class="nav-link">Products</a></li>
+        <li><a href="dealers.html" class="nav-link active-link">Network</a></li>
+        <li><a href="../contact/contact.html" class="nav-link btn-nav">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="network-hero">
+    <div class="hero-overlay"></div>
+    <div class="container center">
+      <h1 class="hero-title fade-up">Our Reach, <em>Your Soil.</em></h1>
+      <p class="hero-subtitle fade-up delay-1">With over 500+ authorized distributors across India, support is never far away.</p>
+    </div>
+  </header>
+
+  <section class="section locator-section">
+    <div class="container">
+      <div class="locator-grid">
+        
+        <div class="locator-sidebar">
+          <div class="sidebar-header">
+            <h3>Find a Distributor</h3>
+            <div class="search-input-wrap">
+              <i class="fa-solid fa-location-crosshairs"></i>
+              <input type="text" id="dealerSearch" placeholder="Search City, State or Zip...">
+            </div>
+          </div>
+          <div class="dealer-list" id="dealerList">
+            </div>
+        </div>
+
+        <div class="locator-map">
+          <div class="map-stage" id="mapStage">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/India_blank_map.svg/800px-India_blank_map.svg.png" alt="India Map" class="base-map">
+            
+            </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section form-section bg-cream">
+    <div class="container split-layout">
+      
+      <div class="form-intro reveal">
+        <h3 class="section-title">Become a <br><em>Partner</em></h3>
+        <p>Join India's fastest-growing agro-chemical network. We offer:</p>
+        <ul class="benefit-list">
+          <li><i class="fa-solid fa-check text-accent"></i> Attractive Margins & Schemes</li>
+          <li><i class="fa-solid fa-check text-accent"></i> Marketing Support</li>
+          <li><i class="fa-solid fa-check text-accent"></i> Technical Training</li>
+        </ul>
+      </div>
+
+      <div class="form-wrapper reveal delay-1">
+        <form id="dealershipForm" class="glass-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="+91 98765..." required>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label>Business / Shop Name</label>
+            <input type="text" placeholder="Enterprise Name" required>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>State</label>
+              <select required>
+                <option value="">Select State</option>
+                <option>Maharashtra</option>
+                <option>Punjab</option>
+                <option>Gujarat</option>
+                <option>Karnataka</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>GST Number (Optional)</label>
+              <input type="text" placeholder="GSTIN">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Message</label>
+            <textarea rows="3" placeholder="Tell us about your current business..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Submit Application</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <a href="https://wa.me/919876543210" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="tooltip">Chat with us!</span>
+  </a>
+
+  <footer class="footer">
+    <div class="container center">
+      <p>&copy; <span id="year"></span> XYZ Pesticides. Innovating Agriculture.</p>
+    </div>
+  </footer>
+
+  <script src="dealers.js"></script>
+</body>
+</html>

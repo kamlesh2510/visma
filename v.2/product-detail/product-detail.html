@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dangal — Product Details | XYZ Pesticides</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="product-detail.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <div class="nav-brand">
+        <a href="../homepage/homepage.html" style="display:flex; align-items:center; gap:8px;">
+            <i class="fa-solid fa-leaf brand-icon"></i> 
+            <span>XYZ<span class="text-accent">Pesticides</span></span>
+        </a>
+      </div>
+      <button class="nav-toggle" id="navToggle"><span class="hamburger"></span></button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="../homepage/homepage.html" class="nav-link">Home</a></li>
+        <li><a href="../products/products.html" class="nav-link">Products</a></li>
+        <li><a href="../aboutus/aboutus.html" class="nav-link">About Us</a></li>
+        <li><a href="../contact/contact.html" class="nav-link btn-nav">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="pdp-hero">
+    <div class="container pdp-grid">
+      <div class="pdp-image-col fade-up">
+        <div class="image-stage">
+          <span class="badge-new">Best Seller</span>
+          <img src="OIP.webp" alt="Dangal Pesticide Bottle" class="main-img">
+          <div class="stage-shadow"></div>
+        </div>
+      </div>
+
+      <div class="pdp-info-col fade-up delay-1">
+        <nav class="breadcrumb">Products / Insecticides / <span>Dangal</span></nav>
+        <h1 class="pdp-title">Dangal 505</h1>
+        <p class="pdp-tagline">Chlorpyrifos 50% + Cypermethrin 5% EC</p>
+        
+        <p class="pdp-desc">
+          A powerful dual-action insecticide that controls sucking pests and bollworms effectively. 
+          Provides instant knockdown and long-lasting protection for cotton and paddy fields.
+        </p>
+
+        <div class="benefit-row">
+          <div class="b-item"><i class="fa-solid fa-bolt"></i> <span>Fast Action</span></div>
+          <div class="b-item"><i class="fa-solid fa-shield-virus"></i> <span>21 Day Protection</span></div>
+          <div class="b-item"><i class="fa-solid fa-wheat-awn"></i> <span>Higher Yield</span></div>
+        </div>
+
+        <div class="pdp-actions">
+          <button class="btn btn-primary"><i class="fa-solid fa-location-dot"></i> Find Dealer Near You</button>
+          <button class="btn btn-outline" id="downloadBrochure"><i class="fa-solid fa-file-pdf"></i> Brochure</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section technical-details">
+    <div class="container">
+      
+      <div class="detail-block reveal">
+        <h3 class="block-title">Mode of <em>Action</em></h3>
+        <div class="moa-container">
+          <div class="moa-visual">
+            <div class="pest-icon"><i class="fa-solid fa-bug"></i></div>
+            <div class="molecule m1"></div>
+            <div class="molecule m2"></div>
+            <div class="molecule m3"></div>
+            <div class="moa-pulse"></div>
+          </div>
+          <div class="moa-text">
+            <h4>Systemic & Contact Action</h4>
+            <p>Dangal works by disrupting the nervous system of the insect. It penetrates the leaf surface (Translaminar) to kill hidden pests and creates a protective barrier on the outer layer.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="detail-block reveal delay-1">
+        <h3 class="block-title">Chemical <em>Composition</em></h3>
+        <div class="table-responsive">
+          <table class="tech-table">
+            <tr>
+              <th>Ingredient</th>
+              <th>Concentration (w/w)</th>
+            </tr>
+            <tr>
+              <td>Chlorpyrifos Tech</td>
+              <td>50.00%</td>
+            </tr>
+            <tr>
+              <td>Cypermethrin Tech</td>
+              <td>5.00%</td>
+            </tr>
+            <tr>
+              <td>Emulsifiers</td>
+              <td>Q.S.</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+
+      <div class="detail-block reveal delay-2">
+        <h3 class="block-title">Dosage & <em>Crops</em></h3>
+        <div class="crop-grid">
+          <div class="crop-card">
+            <div class="crop-icon"><i class="fa-solid fa-cloud-meatball"></i></div> <h4>Cotton</h4>
+            <p><strong>Target:</strong> Bollworm, Aphids</p>
+            <div class="dosage-tag">250ml / Acre</div>
+          </div>
+          <div class="crop-card">
+            <div class="crop-icon"><i class="fa-solid fa-bowl-rice"></i></div>
+            <h4>Rice (Paddy)</h4>
+            <p><strong>Target:</strong> Stem Borer, Leaf Folder</p>
+            <div class="dosage-tag">300ml / Acre</div>
+          </div>
+          <div class="crop-card">
+            <div class="crop-icon"><i class="fa-solid fa-carrot"></i></div>
+            <h4>Vegetables</h4>
+            <p><strong>Target:</strong> Fruit Borer, Thrips</p>
+            <div class="dosage-tag">200ml / Acre</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section safety-video dark-mode">
+    <div class="container split-layout">
+      
+      <div class="safety-col reveal">
+        <h3><i class="fa-solid fa-triangle-exclamation text-accent"></i> Safety & PPE</h3>
+        <p class="safety-intro">Always wear protective gear while spraying.</p>
+        
+        <div class="ppe-icons">
+          <div class="ppe-item" data-tooltip="Wear Mask"><img src="https://img.icons8.com/ios/50/ffffff/gas-mask.png" alt="Mask"></div>
+          <div class="ppe-item" data-tooltip="Wear Gloves"><img src="https://img.icons8.com/ios/50/ffffff/gloves.png" alt="Gloves"></div>
+          <div class="ppe-item" data-tooltip="Wear Boots"><img src="https://img.icons8.com/ios/50/ffffff/boots.png" alt="Boots"></div>
+          <div class="ppe-item" data-tooltip="Wash Hands"><img src="https://img.icons8.com/ios/50/ffffff/wash-your-hands.png" alt="Wash"></div>
+        </div>
+
+        <ul class="warning-list">
+          <li>Keep away from children and pets.</li>
+          <li>Do not spray against the wind direction.</li>
+          <li>Dispose of empty containers safely (crush & bury).</li>
+        </ul>
+      </div>
+
+      <div class="video-col reveal delay-1">
+        <h3>Usage Instructions</h3>
+        <div class="video-thumbnail" id="videoTrigger">
+          <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+          <p>Watch: How to mix Dangal efficiently</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="video-modal" id="videoModal">
+    <div class="modal-content">
+      <span class="close-modal" id="closeModal">&times;</span>
+      <div class="video-placeholder">
+        <i class="fa-brands fa-youtube"></i>
+        <p>Video Player Placeholder</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container center">
+      <p>&copy; <span id="year"></span> XYZ Pesticides. Innovating Agriculture.</p>
+    </div>
+  </footer>
+
+  <script src="product-detail.js"></script>
+</body>
+</html>
